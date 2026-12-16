@@ -1,2 +1,5 @@
-# codeaibc-manahil-dreamworld
-dreamworld by Manahil Fatima
+# dreamworld
+
+Built by **Manahil Fatima** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/manahil/dreamworld/
